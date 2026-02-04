@@ -1,0 +1,23 @@
+# Backend Laravel files
+backend/.env
+backend/vendor/
+backend/node_modules/
+backend/storage/logs/
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/views/
+backend/bootstrap/cache/
+
+# Frontend React files
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.production
+
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
